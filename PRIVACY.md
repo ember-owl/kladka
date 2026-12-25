@@ -7,7 +7,7 @@
 ## Что расширение обрабатывает и зачем
 - Адреса и названия открытых вкладок и то, как на них перешли: чтобы находить дубли и складывать вкладки в папки.
 - Историю закрытых расширением вкладок: чтобы их можно было вернуть.
-- Папки со ссылками, настройки, состояние таймера.
+- Папки со ссылками и настройки.
 
 Содержимое веб-страниц расширение не читает. В режиме инкогнито не работает.
 
@@ -23,7 +23,7 @@
 Использование данных соответствует [Chrome Web Store User Data Policy](https://developer.chrome.com/docs/webstore/program-policies/user-data-faq), включая требования Limited Use.
 
 ## Связь
-Вопросы и сообщения: [github.com/ember-owl/kladka/issues](https://github.com/ember-owl/kladka/issues).
+Вопросы и сообщения: [github.com/ember-owl/kladka/issues](https://github.com/ember-owl/kladka/issues) или paperkry@gmail.com.
 
 ---
 
@@ -36,7 +36,7 @@ Effective 25 December 2026.
 ## What the extension processes and why
 - Addresses and titles of open tabs and how they were opened: to find duplicates and to pack tabs into folders.
 - A history of tabs the extension closed: so you can restore them.
-- Folders with links, settings and the timer state.
+- Folders with links and settings.
 
 The extension does not read page content and does not run in incognito mode.
 
@@ -52,4 +52,4 @@ The history of closed tabs can be turned off or cleared in the settings; by defa
 The use of information complies with the [Chrome Web Store User Data Policy](https://developer.chrome.com/docs/webstore/program-policies/user-data-faq), including the Limited Use requirements.
 
 ## Contact
-Questions and reports: [github.com/ember-owl/kladka/issues](https://github.com/ember-owl/kladka/issues).
+Questions and reports: [github.com/ember-owl/kladka/issues](https://github.com/ember-owl/kladka/issues) or paperkry@gmail.com.
