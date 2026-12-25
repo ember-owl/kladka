@@ -23,7 +23,7 @@
 Использование данных соответствует [Chrome Web Store User Data Policy](https://developer.chrome.com/docs/webstore/program-policies/user-data-faq), включая требования Limited Use.
 
 ## Связь
-Вопросы и сообщения: [github.com/ember-owl/kladka/issues](https://github.com/ember-owl/kladka/issues) или paperkry@gmail.com.
+Вопросы и сообщения: [github.com/ember-owl/kladka/issues](https://github.com/ember-owl/kladka/issues) или vellum.alcove34@hido.email.
 
 ---
 
@@ -52,4 +52,4 @@ The history of closed tabs can be turned off or cleared in the settings; by defa
 The use of information complies with the [Chrome Web Store User Data Policy](https://developer.chrome.com/docs/webstore/program-policies/user-data-faq), including the Limited Use requirements.
 
 ## Contact
-Questions and reports: [github.com/ember-owl/kladka/issues](https://github.com/ember-owl/kladka/issues) or paperkry@gmail.com.
+Questions and reports: [github.com/ember-owl/kladka/issues](https://github.com/ember-owl/kladka/issues) or vellum.alcove34@hido.email.
